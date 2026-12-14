@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+    <meta charset="utf-8"/>
+    <title>domestic_parrots</title>
+    <link href="main.css" rel="stylesheet"/>
+    <link href="form.css" rel="stylesheet"/>
+</head>
+
+<body>
+    <section id="left">
+        <nav>
+            <ul>
+                <li>
+                    <h1><a href="index.html">Title</a></h1>
+                </li>
+                <li>
+                    <h1><a href="page1.html">Parrot 1</a></h1>
+                </li>
+                <li>
+                    <h1><a href="page2.html">Parrot 2</a></h1>
+                </li>
+                <li>
+                    <h1><a href="page3.html">Parrot 3</a></h1>
+                </li>
+                <li>
+                    <h1><a href="page4.html">Parrot 4</a></h1>
+                </li>
+            </ul>
+            <address>
+                <h2><a href="contact.html">Contact</a></h2>
+            </address>
+        </nav>
+    </section>
+
+    <section id="right">
+        <header>
+            <a href="index.html">
+            <img src="title.png" alt="title"/></a>
+        </header>
+
+        <form id="contact">
+            <div class="field">
+                <label for="name">Name</label>
+                <input name="yourName" id="name" type="text" required/><br>
+            </div>
+
+            <div class="field">
+                <label for="mail">E-Mail</label>
+                <input name="yourMail" id="mail" type="text" required/><br>
+            </div>
+
+            <div class="field">
+                <label>Do you plan on adopting a parrot?</label>
+                <input type="radio" id="adoptYes" name="adopt" value="Yes">
+                <label for="adoptYes">Yes</label>
+                <input type="radio" id="adoptNo" name="adopt" value="No">
+                <label for="adoptNo">No</label><br>
+            </div>
+            
+            <div class="field">
+                <label for="budget">What is your budget?</label>
+                <input name="money" id="budget" type="number"
+                    value="0" step="25" min="0" max="1000"/><br>
+            </div>
+
+            <div class="field">
+                <label for="message">Message for Jonathan</label><br>
+                <textarea name="textBox" id="message" required></textarea>
+            </div>
+
+            <div class="buttons">
+                <input type="submit" value="Send"/>
+                <input type="reset" value="Cancel"/>
+            </div>
+        </form>
+
+        <div class="gallery">
+            <div class="item">
+                <div class="image">
+                <a target="_blank" href="cockatiels.jpg">
+                <img src="cockatiels.jpg" alt="cockatiels"/></a>
+                </div>
+                <div class="desc">Cockatiels</div>
+            </div>
+
+            <div class="item">
+                <div class="image">
+                <a target="_blank" href="conures.jpg">
+                <img src="conures.jpg" alt="conures"/></a>
+                </div>
+                <div class="desc">Conures</div>
+            </div>
+
+            <div class="item">
+                <div class="image">
+                <a target="_blank" href="macaws.jpg">
+                <img src="macaws.jpg" alt="macaws"/></a>
+                </div>
+                <div class="desc">Macaws</div>
+            </div>
+
+            <div class="item">
+                <div class="image">
+                <a target="_blank" href="lovebirds.jpg">
+                <img src="lovebirds.jpg" alt="lovebirds"/></a>
+                </div>
+                <div class="desc">Lovebirds</div>
+            </div>
+        </div>
+    </section>
+
+</body>
+
+</html>
