@@ -1,0 +1,24 @@
+/* Page 1 */
+.accordion-button {
+    font-size: 1em;
+    color: rgba(226, 215, 56, 0.747);
+}   
+
+.accordion-body {
+    font-size: 1.5em;
+}
+
+.page1-container {
+    display: flex;
+    justify-content: center;
+}
+
+.page1-container img {
+    width: 100%;
+    height: auto;
+    border: 2.5px solid black;
+    margin: 5px;
+    margin-top: 5%;
+}
+
+/* Page 2 */
